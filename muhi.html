@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Уничтожение мух в Ташкенте — SANITA-DEZ</title>
 <meta name="description" content="Уничтожение тараканов, клопов, скорпионов, муравьёв, грызунов. Дезинфекция, клининг, фумигация в Ташкенте. Выезд в день обращения, гарантия по договору. +998 90 945 42 54">
+<link rel="canonical" href="https://uytoza.uz/muhi.html">
+<meta property="og:title" content="SANITA-DEZ">
+<meta property="og:url" content="https://uytoza.uz/muhi.html">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <style>
@@ -146,6 +150,17 @@ input:invalid:not(:placeholder-shown){outline:2px solid #FF6B5B}</style>
 </div>
 <script>
 (function () {
+  function goal(name) {
+    try { if (window.ym && window.YM_ID) ym(window.YM_ID, 'reachGoal', name); } catch (e) {}
+    try { if (window.gtag) gtag('event', name); } catch (e) {}
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
+    var h = a.getAttribute('href');
+    if (h.indexOf('tel:') === 0) goal('phone_click');
+    else if (h.indexOf('t.me') > -1) goal('telegram_click');
+    else if (h.indexOf('wa.me') > -1) goal('whatsapp_click');
+  });
   var WA = 'https://wa.me/998909454254';
   function fmt(v) {
     var raw = String(v || ''), d = raw.replace(/\D/g, '');
@@ -173,6 +188,7 @@ input:invalid:not(:placeholder-shown){outline:2px solid #FF6B5B}</style>
       }
       var sel = f.querySelector('select');
       var msg = 'Здравствуйте! Заявка с сайта.' + (sel ? ' ' + sel.closest('label').firstChild.textContent.trim() + ': ' + sel.value + '.' : '') + ' Телефон: ' + (ph ? ph.value : '');
+      goal('form_submit');
       window.open(WA + '?text=' + encodeURIComponent(msg), '_blank');
     });
   });
