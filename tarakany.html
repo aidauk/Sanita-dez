@@ -8,6 +8,13 @@
 <link rel="canonical" href="https://uytoza.uz/tarakany.html">
 <meta property="og:title" content="SANITA-DEZ">
 <meta property="og:url" content="https://uytoza.uz/tarakany.html">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MNW7D3HZ');</script>
+<!-- End Google Tag Manager -->
 <!-- Yandex.Metrika counter -->
 <script type="text/javascript">
     (function(m,e,t,r,i,k,a){
@@ -66,6 +73,9 @@ details summary{cursor:pointer}
 input:invalid:not(:placeholder-shown){outline:2px solid #FF6B5B}</style>
 </head>
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MNW7D3HZ" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 <div style="font-family: Inter, system-ui, sans-serif; color: #E9EFEC; background: #0C0F0E; min-height: 100vh">
 
 <header style="border-bottom: 1px solid #1D2422">
@@ -167,6 +177,7 @@ input:invalid:not(:placeholder-shown){outline:2px solid #FF6B5B}</style>
   function goal(name) {
     try { if (window.ym && window.YM_ID) ym(window.YM_ID, 'reachGoal', name); } catch (e) {}
     try { if (window.gtag) gtag('event', name); } catch (e) {}
+    try { (window.dataLayer = window.dataLayer || []).push({ event: name }); } catch (e) {}
   }
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
